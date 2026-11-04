@@ -294,6 +294,34 @@ require('lazy').setup {
         },
       },
     },
+    -- {
+    --   'karb94/neoscroll.nvim',
+    --   opts = {
+    --     -- All options have defaults; you can override keymaps or durations here
+    --     duration_multiplier = 0.8, -- Global duration multiplier (lower = faster)
+    --     easing = 'sine', -- Easing function: quadratic, cubic, quart, quint, circular, sine
+    --     hide_cursor = true, -- Hide cursor while scrolling
+    --     stop_eof = true, -- Stop at end of file
+    --     respect_scrolloff = false, -- Stop scrolling when scrolloff reaches the limit
+    --     cursor_scroll_mode = false, -- Keep cursor fixed when scrolling window
+    --     performance_mode = false, -- Disable syntax highlighting temporarily while scrolling
+    --   },
+    -- },
+    -- ~/.config/nvim/lua/plugins/smear-cursor.lua
+    {
+      'sphamba/smear-cursor.nvim',
+      opts = {
+        -- Enables smooth motion across line moves, windows, and buffers
+        smear_between_buffers = true,
+        smear_between_neighbor_lines = true,
+
+        -- Motion Physics Tuning
+        stiffness = 0.8, -- Higher initial response speed
+        trailing_stiffness = 0.45, -- Allows the tail to stretch gracefully
+        damping = 0.85, -- Prevents unwanted elasticity while keeping motion fluid
+        distance_stop_animating = 0.1, -- Snaps precisely to destination
+      },
+    },
     {
       -- amongst your other plugins
       -- { 'akinsho/toggleterm.nvim', version = '*', config = true },
