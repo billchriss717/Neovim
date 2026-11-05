@@ -298,6 +298,7 @@ require('lazy').setup {
       'karb94/neoscroll.nvim',
       opts = {
         -- All options have defaults; you can override keymaps or durations here
+        mappings = { '<C-u>', '<C-d>', '<C-f>', 'zt', 'zz', 'zb' },
         duration_multiplier = 0.8, -- Global duration multiplier (lower = faster)
         easing = 'sine', -- Easing function: quadratic, cubic, quart, quint, circular, sine
         hide_cursor = true, -- Hide cursor while scrolling
