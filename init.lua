@@ -1,5 +1,19 @@
 -- Billy's Configuration for neovim
 --  NOTE: Must happen before plugins are loaded (otherwise wrong leader will be used)
+--
+-- Ctrl+Backspace: delete previous word
+vim.keymap.set('i', '<C-BS>', '<C-w>', {
+  noremap = true,
+  silent = true,
+  desc = 'Delete previous word',
+})
+
+vim.keymap.set('t', '<C-BS>', '<C-w>', {
+  noremap = true,
+  silent = true,
+  desc = 'Delete previous word',
+})
+
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
